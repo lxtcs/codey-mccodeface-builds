@@ -8,6 +8,15 @@
       "bundleIdentifier": "com.example.codespaces",
       "versions": [
         {
+          "version": "1.0.23",
+          "buildVersion": "23",
+          "date": "2026-12-16T14:46:59Z",
+          "localizedDescription": "\u2022 404 everywhere something isn't found; outlined 4s, Codey glitched alike\n\u2022 No codespace: a glitched 404 with Codey as the 0\n\u2022 Compile card: branch first, workflow as a menu grouped by origin\n\u2022 Compile: hide the Workflow Editor's Default Workflow when there is a codemagic.yaml\n\u2022 Compile: name the default build machine and list each machine once\n\u2022 Build notifications without emoji\n\u2022 Compile: show Codemagic's own status instead of explaining it\n\u2022 Compile: refresh every 3 s while the tab is open\n\u2022 Compile: keep build status live without pulling down\n\u2022 One repository picker for the whole app\n\u2022 Keep \"min ago\" times right while on screen\n\u2022 Build list and file browser: show a fixed \"18 min ago\" instead of a ticking counter\n\u2022 Uniform top-left switcher in every tab; Codespaces shows one codespace\n\u2022 Compile: say what a waiting build is waiting for\n\u2022 Add Source control: git commit, push, pull and more per codespace",
+          "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-23/CodeyMcCodeface-23.ipa",
+          "size": 13826241,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.22",
           "buildVersion": "22",
           "date": "2026-12-16T14:17:45Z",
@@ -86,15 +95,6 @@
           "localizedDescription": "\u2022 Add repository: check Codemagic's GitHub App access and offer to grant it\n\u2022 Compile: add repositories to Codemagic from the repository menu\n\u2022 Compile: repository picker text follows light/dark mode\n\u2022 Compile: repository picker in the navigation bar, level with the ... menu\n\u2022 Fix duplicate ShareSheet/SharedFile; stop failed IPA builds from being published\n\u2022 Compile: install via download and share sheet instead of the sidestore:// link\n\u2022 Compile: Live Activity for running builds, finish notification outside the tab",
           "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-12/CodeyMcCodeface-12.ipa",
           "size": 11983172,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.11",
-          "buildVersion": "11",
-          "date": "2026-12-16T07:27:43Z",
-          "localizedDescription": "\u2022 Fix duplicate ShareSheet/SharedFile; stop failed IPA builds from being published\n\u2022 Compile: install via download and share sheet instead of the sidestore:// link\n\u2022 Compile: Live Activity for running builds, finish notification outside the tab",
-          "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-11/CodeyMcCodeface-11.ipa",
-          "size": 11905605,
           "minOSVersion": "17.0"
         }
       ],
