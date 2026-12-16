@@ -9,6 +9,15 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "3",
+          "date": "2026-12-16T03:00:16Z",
+          "localizedDescription": "\u2022 CI: fast IPA workflow and one-tap SideStore updates\n\u2022 Fix codespace states flipping back to Offline\n\u2022 CI: put the build number in the IPA and zip names\n\u2022 Editor: colour themes, themed screen and key bar\n\u2022 File browser: highlight uncommitted changes",
+          "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-3/CodeyMcCodeface-3.ipa",
+          "size": 11635567,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "2",
           "date": "2026-12-15T18:34:04Z",
           "localizedDescription": "\u2022 CI: fast IPA workflow and one-tap SideStore updates\n\u2022 Fix codespace states flipping back to Offline\n\u2022 CI: put the build number in the IPA and zip names\n\u2022 Editor: colour themes, themed screen and key bar\n\u2022 File browser: highlight uncommitted changes",
