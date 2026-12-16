@@ -8,6 +8,15 @@
       "bundleIdentifier": "com.example.codespaces",
       "versions": [
         {
+          "version": "1.0.11",
+          "buildVersion": "11",
+          "date": "2026-12-16T07:27:43Z",
+          "localizedDescription": "\u2022 Fix duplicate ShareSheet/SharedFile; stop failed IPA builds from being published\n\u2022 Compile: install via download and share sheet instead of the sidestore:// link\n\u2022 Compile: Live Activity for running builds, finish notification outside the tab",
+          "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-11/CodeyMcCodeface-11.ipa",
+          "size": 11905605,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.10",
           "buildVersion": "10",
           "date": "2026-12-16T07:06:00Z",
