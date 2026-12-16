@@ -9,6 +9,15 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "5",
+          "date": "2026-12-16T05:25:52Z",
+          "localizedDescription": "\u2022 Compile tab: fix crash when opening a build step",
+          "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-5/CodeyMcCodeface-5.ipa",
+          "size": 11805196,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "4",
           "date": "2026-12-16T04:29:42Z",
           "localizedDescription": "\u2022 Add a Compile tab for Codemagic builds",
