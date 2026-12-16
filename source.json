@@ -8,6 +8,15 @@
       "bundleIdentifier": "com.example.codespaces",
       "versions": [
         {
+          "version": "1.0.7",
+          "buildVersion": "7",
+          "date": "2026-12-16T05:58:06Z",
+          "localizedDescription": "\u2022 Compile tab: branch menu instead of a text field\n\u2022 Compile tab: live timer for the running step in the build detail\n\u2022 Compile tab: show the current step of running builds",
+          "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-7/CodeyMcCodeface-7.ipa",
+          "size": 11832505,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.6",
           "buildVersion": "6",
           "date": "2026-12-16T05:39:47Z",
