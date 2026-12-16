@@ -8,6 +8,15 @@
       "bundleIdentifier": "com.example.codespaces",
       "versions": [
         {
+          "version": "1.0.16",
+          "buildVersion": "16",
+          "date": "2026-12-16T10:21:54Z",
+          "localizedDescription": "\u2022 Redesign in the Codey banner style: dark canvas, neon accent, stencil titles, Codey mascot\n\u2022 Compile: show queued/waiting state and time in a build row before its first step\n\u2022 Compile: repository picker as plain text, without the glass button\n\u2022 Compile: request at most 64 KB of a step's log (the API's limit)\n\u2022 Add repository: check Codemagic's GitHub App access and offer to grant it\n\u2022 Compile: add repositories to Codemagic from the repository menu\n\u2022 Compile: repository picker text follows light/dark mode\n\u2022 Compile: repository picker in the navigation bar, level with the ... menu\n\u2022 Fix duplicate ShareSheet/SharedFile; stop failed IPA builds from being published\n\u2022 Compile: install via download and share sheet instead of the sidestore:// link\n\u2022 Compile: Live Activity for running builds, finish notification outside the tab",
+          "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-16/CodeyMcCodeface-16.ipa",
+          "size": 12285117,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.14",
           "buildVersion": "14",
           "date": "2026-12-16T08:48:25Z",
@@ -86,15 +95,6 @@
           "localizedDescription": "\u2022 Compile tab: fix crash when opening a build step",
           "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-5/CodeyMcCodeface-5.ipa",
           "size": 11805196,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "4",
-          "date": "2026-12-16T04:29:42Z",
-          "localizedDescription": "\u2022 Add a Compile tab for Codemagic builds",
-          "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-4/CodeyMcCodeface-4.ipa",
-          "size": 11805290,
           "minOSVersion": "17.0"
         }
       ],
