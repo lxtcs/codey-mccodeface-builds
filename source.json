@@ -8,6 +8,15 @@
       "bundleIdentifier": "com.example.codespaces",
       "versions": [
         {
+          "version": "1.0.6",
+          "buildVersion": "6",
+          "date": "2026-12-16T05:39:47Z",
+          "localizedDescription": "\u2022 Version each build as 1.0.<build> so SideStore offers updates",
+          "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-6/CodeyMcCodeface-6.ipa",
+          "size": 11805859,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.0",
           "buildVersion": "5",
           "date": "2026-12-16T05:25:52Z",
