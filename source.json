@@ -8,6 +8,15 @@
       "bundleIdentifier": "com.example.codespaces",
       "versions": [
         {
+          "version": "1.0.19",
+          "buildVersion": "19",
+          "date": "2026-12-16T12:26:43Z",
+          "localizedDescription": "\u2022 Keep \"min ago\" times right while on screen\n\u2022 Build list and file browser: show a fixed \"18 min ago\" instead of a ticking counter\n\u2022 Uniform top-left switcher in every tab; Codespaces shows one codespace\n\u2022 Compile: say what a waiting build is waiting for\n\u2022 Add Source control: git commit, push, pull and more per codespace\n\u2022 Compile: stop step timers once the build ended; detect the current step by its end time\n\u2022 Login: drop the feature line under the tagline\n\u2022 Redesign: green tint set in code (no more system blue), palette colours for status, Codey app icon\n\u2022 Redesign in the Codey banner style: dark canvas, neon accent, stencil titles, Codey mascot\n\u2022 Compile: show queued/waiting state and time in a build row before its first step\n\u2022 Compile: repository picker as plain text, without the glass button\n\u2022 Compile: request at most 64 KB of a step's log (the API's limit)\n\u2022 Add repository: check Codemagic's GitHub App access and offer to grant it\n\u2022 Compile: add repositories to Codemagic from the repository menu\n\u2022 Compile: repository picker text follows light/dark mode",
+          "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-19/CodeyMcCodeface-19.ipa",
+          "size": 13655597,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.18",
           "buildVersion": "18",
           "date": "2026-12-16T12:05:02Z",
@@ -86,15 +95,6 @@
           "localizedDescription": "\u2022 Compile tab: \"Run build on\" machine picker above Start build\n\u2022 Compile tab: repository picker as a header line instead of in the ... menu\n\u2022 Settings: version, build and commit SHA as a footer at the bottom",
           "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-9/CodeyMcCodeface-9.ipa",
           "size": 11845160,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.7",
-          "buildVersion": "7",
-          "date": "2026-12-16T05:58:06Z",
-          "localizedDescription": "\u2022 Compile tab: branch menu instead of a text field\n\u2022 Compile tab: live timer for the running step in the build detail\n\u2022 Compile tab: show the current step of running builds",
-          "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-7/CodeyMcCodeface-7.ipa",
-          "size": 11832505,
           "minOSVersion": "17.0"
         }
       ],
