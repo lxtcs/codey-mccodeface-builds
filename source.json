@@ -8,6 +8,15 @@
       "bundleIdentifier": "com.example.codespaces",
       "versions": [
         {
+          "version": "1.0.12",
+          "buildVersion": "12",
+          "date": "2026-12-16T08:18:55Z",
+          "localizedDescription": "\u2022 Add repository: check Codemagic's GitHub App access and offer to grant it\n\u2022 Compile: add repositories to Codemagic from the repository menu\n\u2022 Compile: repository picker text follows light/dark mode\n\u2022 Compile: repository picker in the navigation bar, level with the ... menu\n\u2022 Fix duplicate ShareSheet/SharedFile; stop failed IPA builds from being published\n\u2022 Compile: install via download and share sheet instead of the sidestore:// link\n\u2022 Compile: Live Activity for running builds, finish notification outside the tab",
+          "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-12/CodeyMcCodeface-12.ipa",
+          "size": 11983172,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.11",
           "buildVersion": "11",
           "date": "2026-12-16T07:27:43Z",
