@@ -9,6 +9,15 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "4",
+          "date": "2026-12-16T04:29:42Z",
+          "localizedDescription": "\u2022 Add a Compile tab for Codemagic builds",
+          "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-4/CodeyMcCodeface-4.ipa",
+          "size": 11805290,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "3",
           "date": "2026-12-16T03:00:16Z",
           "localizedDescription": "\u2022 CI: fast IPA workflow and one-tap SideStore updates\n\u2022 Fix codespace states flipping back to Offline\n\u2022 CI: put the build number in the IPA and zip names\n\u2022 Editor: colour themes, themed screen and key bar\n\u2022 File browser: highlight uncommitted changes",
