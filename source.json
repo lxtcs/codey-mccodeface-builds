@@ -8,6 +8,15 @@
       "bundleIdentifier": "com.example.codespaces",
       "versions": [
         {
+          "version": "1.0.10",
+          "buildVersion": "10",
+          "date": "2026-12-16T07:06:00Z",
+          "localizedDescription": "\u2022 Compile: install via download and share sheet instead of the sidestore:// link\n\u2022 Compile: Live Activity for running builds, finish notification outside the tab",
+          "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-10/CodeyMcCodeface-10.ipa",
+          "size": 176868,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.9",
           "buildVersion": "9",
           "date": "2026-12-16T06:46:51Z",
