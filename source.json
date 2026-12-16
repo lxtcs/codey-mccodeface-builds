@@ -8,6 +8,15 @@
       "bundleIdentifier": "com.example.codespaces",
       "versions": [
         {
+          "version": "1.0.14",
+          "buildVersion": "14",
+          "date": "2026-12-16T08:48:25Z",
+          "localizedDescription": "\u2022 Compile: show queued/waiting state and time in a build row before its first step\n\u2022 Compile: new-build form as native list rows instead of the gradient tile\n\u2022 Compile: repository picker as plain text, without the glass button\n\u2022 Compile: request at most 64 KB of a step's log (the API's limit)\n\u2022 Add repository: check Codemagic's GitHub App access and offer to grant it\n\u2022 Compile: add repositories to Codemagic from the repository menu\n\u2022 Compile: repository picker text follows light/dark mode\n\u2022 Compile: repository picker in the navigation bar, level with the ... menu\n\u2022 Fix duplicate ShareSheet/SharedFile; stop failed IPA builds from being published\n\u2022 Compile: install via download and share sheet instead of the sidestore:// link\n\u2022 Compile: Live Activity for running builds, finish notification outside the tab",
+          "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-14/CodeyMcCodeface-14.ipa",
+          "size": 11965511,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.13",
           "buildVersion": "13",
           "date": "2026-12-16T08:31:08Z",
@@ -86,15 +95,6 @@
           "localizedDescription": "\u2022 Add a Compile tab for Codemagic builds",
           "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-4/CodeyMcCodeface-4.ipa",
           "size": 11805290,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "3",
-          "date": "2026-12-16T03:00:16Z",
-          "localizedDescription": "\u2022 CI: fast IPA workflow and one-tap SideStore updates\n\u2022 Fix codespace states flipping back to Offline\n\u2022 CI: put the build number in the IPA and zip names\n\u2022 Editor: colour themes, themed screen and key bar\n\u2022 File browser: highlight uncommitted changes",
-          "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-3/CodeyMcCodeface-3.ipa",
-          "size": 11635567,
           "minOSVersion": "17.0"
         }
       ],
