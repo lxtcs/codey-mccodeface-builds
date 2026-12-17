@@ -8,6 +8,15 @@
       "bundleIdentifier": "com.example.codespaces",
       "versions": [
         {
+          "version": "1.0.29",
+          "buildVersion": "29",
+          "date": "2026-12-17T03:39:14Z",
+          "localizedDescription": "\u2022 Login glitch: two glitches take turns, SEV1 harder and more often\n\u2022 Code editor follows the app theme\n\u2022 Settings: call the colour screen Themes\n\u2022 Settings \u203a Colors: appearance on top, previews in the current look\n\u2022 Install with SideStore through a public artifact link",
+          "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-29/CodeyMcCodeface-29.ipa",
+          "size": 15514784,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.28",
           "buildVersion": "28",
           "date": "2026-12-16T22:04:02Z",
@@ -86,15 +95,6 @@
           "localizedDescription": "\u2022 Add Source control: git commit, push, pull and more per codespace\n\u2022 Compile: stop step timers once the build ended; detect the current step by its end time\n\u2022 Login: drop the feature line under the tagline\n\u2022 Redesign: green tint set in code (no more system blue), palette colours for status, Codey app icon\n\u2022 Redesign in the Codey banner style: dark canvas, neon accent, stencil titles, Codey mascot\n\u2022 Compile: show queued/waiting state and time in a build row before its first step\n\u2022 Compile: repository picker as plain text, without the glass button\n\u2022 Compile: request at most 64 KB of a step's log (the API's limit)\n\u2022 Add repository: check Codemagic's GitHub App access and offer to grant it\n\u2022 Compile: add repositories to Codemagic from the repository menu\n\u2022 Compile: repository picker text follows light/dark mode\n\u2022 Compile: repository picker in the navigation bar, level with the ... menu\n\u2022 Fix duplicate ShareSheet/SharedFile; stop failed IPA builds from being published\n\u2022 Compile: install via download and share sheet instead of the sidestore:// link\n\u2022 Compile: Live Activity for running builds, finish notification outside the tab",
           "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-18/CodeyMcCodeface-18.ipa",
           "size": 13588264,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.17",
-          "buildVersion": "17",
-          "date": "2026-12-16T10:38:20Z",
-          "localizedDescription": "\u2022 Login: drop the feature line under the tagline\n\u2022 Redesign: green tint set in code (no more system blue), palette colours for status, Codey app icon\n\u2022 Redesign in the Codey banner style: dark canvas, neon accent, stencil titles, Codey mascot\n\u2022 Compile: show queued/waiting state and time in a build row before its first step\n\u2022 Compile: repository picker as plain text, without the glass button\n\u2022 Compile: request at most 64 KB of a step's log (the API's limit)\n\u2022 Add repository: check Codemagic's GitHub App access and offer to grant it\n\u2022 Compile: add repositories to Codemagic from the repository menu\n\u2022 Compile: repository picker text follows light/dark mode\n\u2022 Compile: repository picker in the navigation bar, level with the ... menu\n\u2022 Fix duplicate ShareSheet/SharedFile; stop failed IPA builds from being published\n\u2022 Compile: install via download and share sheet instead of the sidestore:// link\n\u2022 Compile: Live Activity for running builds, finish notification outside the tab",
-          "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-17/CodeyMcCodeface-17.ipa",
-          "size": 13078257,
           "minOSVersion": "17.0"
         }
       ],
