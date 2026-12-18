@@ -8,6 +8,15 @@
       "bundleIdentifier": "com.example.codespaces",
       "versions": [
         {
+          "version": "1.0.53",
+          "buildVersion": "53",
+          "date": "2026-12-18T11:39:18Z",
+          "localizedDescription": "\u2022 Themes: the theme switch rebuilds the screens again",
+          "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-53/CodeyMcCodeface-53.ipa",
+          "size": 15506417,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.52",
           "buildVersion": "52",
           "date": "2026-12-18T10:33:10Z",
@@ -86,15 +95,6 @@
           "localizedDescription": "\u2022 Show long Codemagic step logs instead of a blank screen\n\u2022 Fix pull request dialogs after moving them onto their buttons\n\u2022 Show build screen errors at the top\n\u2022 Install builds through SideStore's URL scheme\n\u2022 Origin: segmented Branches, Pulls, Files and History\n\u2022 Show confirmation dialogs from the button that opened them\n\u2022 Rename the Repository tab to Origin, with the branch icon\n\u2022 Conflict warnings in the app's own dialog\n\u2022 Warn when a GitHub edit and a codespace work on the same branch\n\u2022 Edit repository files on GitHub in the code editor\n\u2022 Repository tab: branches, pull requests, history and files on GitHub\n\u2022 Rename the Compile tab to Workflows\n\u2022 Running builds: hollow badge with a spinning ring, striped progress bar\n\u2022 Compile: running builds in the app's neon green instead of cyan\n\u2022 Live Activity in the app's colours; remove a stray preview image",
           "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-27/CodeyMcCodeface-27.ipa",
           "size": 14420936,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.25",
-          "buildVersion": "25",
-          "date": "2026-12-16T15:29:01Z",
-          "localizedDescription": "\u2022 Edit repository files on GitHub in the code editor\n\u2022 Repository tab: branches, pull requests, history and files on GitHub\n\u2022 Rename the Compile tab to Workflows\n\u2022 Running builds: hollow badge with a spinning ring, striped progress bar\n\u2022 Compile: running builds in the app's neon green instead of cyan\n\u2022 Live Activity in the app's colours; remove a stray preview image\n\u2022 Compile tab: don't show cut-off requests as an error\n\u2022 404 everywhere something isn't found; outlined 4s, Codey glitched alike\n\u2022 No codespace: a glitched 404 with Codey as the 0\n\u2022 Compile card: branch first, workflow as a menu grouped by origin\n\u2022 Compile: hide the Workflow Editor's Default Workflow when there is a codemagic.yaml\n\u2022 Compile: name the default build machine and list each machine once\n\u2022 Build notifications without emoji\n\u2022 Compile: show Codemagic's own status instead of explaining it\n\u2022 Compile: refresh every 3 s while the tab is open",
-          "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-25/CodeyMcCodeface-25.ipa",
-          "size": 14312095,
           "minOSVersion": "17.0"
         }
       ],
