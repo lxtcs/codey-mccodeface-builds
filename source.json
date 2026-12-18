@@ -8,6 +8,15 @@
       "bundleIdentifier": "com.example.codespaces",
       "versions": [
         {
+          "version": "1.0.33",
+          "buildVersion": "33",
+          "date": "2026-12-18T03:43:52Z",
+          "localizedDescription": "\u2022 Codemagic: only the v3 API; add repositories on Codemagic's website\n\u2022 Codemagic: compile timing, and a trial workflow that caches the build\n\u2022 Workflows: list workflows from codemagic.yaml that Codemagic's API misses\n\u2022 Themes: each theme in a tile of its own\n\u2022 Tab bar icons follow the theme: tint the windows, not every view\n\u2022 Fix \"unsupported URL\" when downloading or installing an IPA\n\u2022 SideStore: hand over the direct storage link of the IPA\n\u2022 Start the theme fade at once and recolour the tab bar icons\n\u2022 Fade between themes and mark the selected one with Codey\n\u2022 Workflows: a Runs section with the newest 10, Load more and Show all\n\u2022 Login glitch: two glitches take turns, SEV1 harder and more often\n\u2022 Code editor follows the app theme\n\u2022 Settings: call the colour screen Themes\n\u2022 Settings \u203a Colors: appearance on top, previews in the current look\n\u2022 Install with SideStore through a public artifact link",
+          "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-33/CodeyMcCodeface-33.ipa",
+          "size": 15476457,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.32",
           "buildVersion": "32",
           "date": "2026-12-17T21:23:49Z",
@@ -86,15 +95,6 @@
           "localizedDescription": "\u2022 404 everywhere something isn't found; outlined 4s, Codey glitched alike\n\u2022 No codespace: a glitched 404 with Codey as the 0\n\u2022 Compile card: branch first, workflow as a menu grouped by origin\n\u2022 Compile: hide the Workflow Editor's Default Workflow when there is a codemagic.yaml\n\u2022 Compile: name the default build machine and list each machine once\n\u2022 Build notifications without emoji\n\u2022 Compile: show Codemagic's own status instead of explaining it\n\u2022 Compile: refresh every 3 s while the tab is open\n\u2022 Compile: keep build status live without pulling down\n\u2022 One repository picker for the whole app\n\u2022 Keep \"min ago\" times right while on screen\n\u2022 Build list and file browser: show a fixed \"18 min ago\" instead of a ticking counter\n\u2022 Uniform top-left switcher in every tab; Codespaces shows one codespace\n\u2022 Compile: say what a waiting build is waiting for\n\u2022 Add Source control: git commit, push, pull and more per codespace",
           "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-23/CodeyMcCodeface-23.ipa",
           "size": 13826241,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.22",
-          "buildVersion": "22",
-          "date": "2026-12-16T14:17:45Z",
-          "localizedDescription": "\u2022 Compile: hide the Workflow Editor's Default Workflow when there is a codemagic.yaml\n\u2022 Compile: name the default build machine and list each machine once\n\u2022 Build notifications without emoji\n\u2022 Compile: show Codemagic's own status instead of explaining it\n\u2022 Compile: refresh every 3 s while the tab is open\n\u2022 Compile: keep build status live without pulling down\n\u2022 One repository picker for the whole app\n\u2022 Keep \"min ago\" times right while on screen\n\u2022 Build list and file browser: show a fixed \"18 min ago\" instead of a ticking counter\n\u2022 Uniform top-left switcher in every tab; Codespaces shows one codespace\n\u2022 Compile: say what a waiting build is waiting for\n\u2022 Add Source control: git commit, push, pull and more per codespace\n\u2022 Compile: stop step timers once the build ended; detect the current step by its end time\n\u2022 Login: drop the feature line under the tagline\n\u2022 Redesign: green tint set in code (no more system blue), palette colours for status, Codey app icon",
-          "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-22/CodeyMcCodeface-22.ipa",
-          "size": 13677243,
           "minOSVersion": "17.0"
         }
       ],
