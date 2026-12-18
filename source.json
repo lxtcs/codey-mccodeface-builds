@@ -8,6 +8,15 @@
       "bundleIdentifier": "com.example.codespaces",
       "versions": [
         {
+          "version": "1.0.1",
+          "buildVersion": "1",
+          "date": "2026-12-18T04:03:03Z",
+          "localizedDescription": "\u2022 Workflows: pull to refresh also reloads the workflows",
+          "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-1/CodeyMcCodeface-1.ipa",
+          "size": 15479499,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.33",
           "buildVersion": "33",
           "date": "2026-12-18T03:43:52Z",
@@ -86,15 +95,6 @@
           "localizedDescription": "\u2022 Running builds: hollow badge with a spinning ring, striped progress bar\n\u2022 Compile: running builds in the app's neon green instead of cyan\n\u2022 Live Activity in the app's colours; remove a stray preview image\n\u2022 Compile tab: don't show cut-off requests as an error\n\u2022 404 everywhere something isn't found; outlined 4s, Codey glitched alike\n\u2022 No codespace: a glitched 404 with Codey as the 0\n\u2022 Compile card: branch first, workflow as a menu grouped by origin\n\u2022 Compile: hide the Workflow Editor's Default Workflow when there is a codemagic.yaml\n\u2022 Compile: name the default build machine and list each machine once\n\u2022 Build notifications without emoji\n\u2022 Compile: show Codemagic's own status instead of explaining it\n\u2022 Compile: refresh every 3 s while the tab is open\n\u2022 Compile: keep build status live without pulling down\n\u2022 One repository picker for the whole app\n\u2022 Keep \"min ago\" times right while on screen",
           "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-24/CodeyMcCodeface-24.ipa",
           "size": 13854448,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.23",
-          "buildVersion": "23",
-          "date": "2026-12-16T14:46:59Z",
-          "localizedDescription": "\u2022 404 everywhere something isn't found; outlined 4s, Codey glitched alike\n\u2022 No codespace: a glitched 404 with Codey as the 0\n\u2022 Compile card: branch first, workflow as a menu grouped by origin\n\u2022 Compile: hide the Workflow Editor's Default Workflow when there is a codemagic.yaml\n\u2022 Compile: name the default build machine and list each machine once\n\u2022 Build notifications without emoji\n\u2022 Compile: show Codemagic's own status instead of explaining it\n\u2022 Compile: refresh every 3 s while the tab is open\n\u2022 Compile: keep build status live without pulling down\n\u2022 One repository picker for the whole app\n\u2022 Keep \"min ago\" times right while on screen\n\u2022 Build list and file browser: show a fixed \"18 min ago\" instead of a ticking counter\n\u2022 Uniform top-left switcher in every tab; Codespaces shows one codespace\n\u2022 Compile: say what a waiting build is waiting for\n\u2022 Add Source control: git commit, push, pull and more per codespace",
-          "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-23/CodeyMcCodeface-23.ipa",
-          "size": 13826241,
           "minOSVersion": "17.0"
         }
       ],
