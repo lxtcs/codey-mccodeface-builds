@@ -8,12 +8,12 @@
       "bundleIdentifier": "com.example.codespaces",
       "versions": [
         {
-          "version": "1.0.1",
-          "buildVersion": "1",
-          "date": "2026-12-18T04:03:03Z",
-          "localizedDescription": "\u2022 Workflows: pull to refresh also reloads the workflows",
-          "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-1/CodeyMcCodeface-1.ipa",
-          "size": 15479499,
+          "version": "1.0.51",
+          "buildVersion": "51",
+          "date": "2026-12-18T05:54:44Z",
+          "localizedDescription": "\u2022 One build number for every Codemagic workflow",
+          "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-51/CodeyMcCodeface-51.ipa",
+          "size": 15479573,
           "minOSVersion": "17.0"
         },
         {
