@@ -8,6 +8,15 @@
       "bundleIdentifier": "com.example.codespaces",
       "versions": [
         {
+          "version": "1.0.58",
+          "buildVersion": "58",
+          "date": "2026-12-28T10:06:37Z",
+          "localizedDescription": "\u2022 Workflows: a build waiting for a machine shows its status, not a step\n\u2022 Workflows: keep downloaded IPAs, so sharing one again is instant\n\u2022 Themes: the list stays where it was scrolled when switching theme\n\u2022 Clean up leftovers from the theme work",
+          "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-58/CodeyMcCodeface-58.ipa",
+          "size": 15532062,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.56",
           "buildVersion": "56",
           "date": "2026-12-18T13:00:58Z",
@@ -86,15 +95,6 @@
           "localizedDescription": "\u2022 Login glitch: two glitches take turns, SEV1 harder and more often\n\u2022 Code editor follows the app theme\n\u2022 Settings: call the colour screen Themes\n\u2022 Settings \u203a Colors: appearance on top, previews in the current look\n\u2022 Install with SideStore through a public artifact link",
           "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-29/CodeyMcCodeface-29.ipa",
           "size": 15514784,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.28",
-          "buildVersion": "28",
-          "date": "2026-12-16T22:04:02Z",
-          "localizedDescription": "\u2022 Login: Codey glitches every few seconds\n\u2022 SEV1 Codey: settle on the new slice pattern\n\u2022 Codey: brighter Bootcamp green, calmer glitch on SEV1's 404\n\u2022 Codey: neon pink, military green, and a red, extra glitched SEV1\n\u2022 Codey and the 404 artwork in each scheme's colour",
-          "downloadURL": "https://github.com/lxtcs/codey-mccodeface-builds/releases/download/build-28/CodeyMcCodeface-28.ipa",
-          "size": 15526165,
           "minOSVersion": "17.0"
         }
       ],
